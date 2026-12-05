@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#dfe3cf"/>
+<rect y="110" width="300" height="90" fill="#4a5a3a"/>
+<g stroke="#7a8a4a" stroke-width="3"><path d="M20 110 L16 50 M30 110 L34 40 M42 110 L40 60 M250 110 L246 44 M262 110 L266 56 M276 110 L272 40"/></g>
+<ellipse cx="150" cy="118" rx="70" ry="14" fill="#a7814f"/>
+<g fill="#6f8f3a"><path d="M100 110 L84 60 L104 96 Z"/><path d="M108 104 L100 46 L116 92 Z"/><path d="M120 98 L120 40 L130 92 Z"/><path d="M134 96 L142 40 L144 92 Z"/><path d="M148 98 L166 46 L158 96 Z"/><path d="M160 104 L184 58 L168 104 Z"/><path d="M168 112 L196 76 L174 114 Z"/><path d="M98 116 L72 86 L96 108 Z"/></g>
+<ellipse cx="134" cy="100" rx="22" ry="20" fill="#b48a55"/>
+<circle cx="126" cy="96" r="3" fill="#111"/><circle cx="142" cy="96" r="3" fill="#111"/>
+<path d="M130 108 L134 112 L138 108 Z" fill="#3a2a1a"/>
+<path d="M200 120 C 206 100 222 96 230 104 L 236 100 L 238 110 L 244 108 L 240 118 L 246 120 L 236 126 Z" fill="#b48a55" stroke="#8a6a3a"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#eee">
+<rect x="20" y="182" width="50" height="5" fill="#eee"/><text x="76" y="188">1 m</text>
+</g>
+</svg>
