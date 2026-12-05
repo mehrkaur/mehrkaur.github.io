@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#f7f5ef"/>
+<path d="M70 60 Q 150 40 225 70 L235 135 Q 160 150 80 140 Z" fill="#4a3627"/>
+<g stroke="#3a2a1e" stroke-width="2"><path d="M90 140v14M110 142v14M130 142v12M150 142v14M170 142v12M190 140v14M210 138v14"/></g>
+<rect x="92" y="138" width="14" height="40" fill="#3a2a1e"/><rect x="118" y="140" width="14" height="38" fill="#3a2a1e"/>
+<rect x="184" y="136" width="14" height="42" fill="#3a2a1e"/><rect x="208" y="134" width="14" height="44" fill="#3a2a1e"/>
+<rect x="110" y="40" width="80" height="30" rx="4" fill="#a8763e"/>
+<path d="M110 55 H190" stroke="#e3b23c" stroke-width="3"/>
+<ellipse cx="58" cy="92" rx="26" ry="22" fill="#3a2a1e"/>
+<g fill="none" stroke="#d8cbb0" stroke-width="3">
+<path d="M48 74 C 40 66 44 58 36 50 C 30 44 34 36 28 30"/>
+<path d="M50 72 C 46 62 38 60 38 50 C 38 42 30 38 30 30"/>
+<path d="M68 74 C 76 64 72 58 80 50 C 86 44 82 36 88 30"/>
+<path d="M66 72 C 70 62 78 60 78 50 C 78 42 86 38 86 30"/>
+</g>
+<circle cx="48" cy="90" r="3" fill="#111"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333">
+<rect x="230" y="182" width="50" height="5" fill="#333"/><text x="198" y="188">1 m</text>
+</g>
+</svg>
