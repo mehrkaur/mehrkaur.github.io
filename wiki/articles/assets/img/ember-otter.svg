@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#f4ece4"/>
+<path d="M0 120 Q 150 104 300 120 V200 H0 Z" fill="#8fbfc4"/>
+<g fill="none" stroke="#d8d8d8" stroke-width="3" opacity="0.8"><path d="M40 100 q 8 -14 0 -28 q -8 -14 0 -28"/><path d="M250 100 q 8 -14 0 -28 q -8 -14 0 -28"/></g>
+<path d="M70 124 C 90 96 170 90 210 112 C 230 122 262 126 286 116 C 266 132 236 136 206 132 C 160 142 100 140 70 124 Z" fill="#a0442a"/>
+<circle cx="82" cy="112" r="20" fill="#a0442a"/>
+<circle cx="74" cy="108" r="3" fill="#111"/><circle cx="66" cy="116" r="3" fill="#3a1a10"/>
+<g stroke="#ffb347" stroke-width="2" stroke-linecap="round"><path d="M100 100 l2 -5 M120 96 l1 -5 M140 94 l1 -5 M160 96 l1 -5 M180 100 l2 -5 M200 108 l2 -5 M230 118 l2 -5 M256 120 l2 -5 M276 116 l2 -5 M88 94 l-1 -5 M70 96 l-2 -5"/></g>
+<path d="M60 128 l-10 6 l6 2 l-4 6 l10 -4 z" fill="#c4562a"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333">
+<rect x="20" y="182" width="44" height="5" fill="#333"/><text x="70" y="188">20 cm</text>
+</g>
+</svg>

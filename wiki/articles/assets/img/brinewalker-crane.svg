@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#eef1f4"/>
+<ellipse cx="150" cy="176" rx="140" ry="18" fill="#cfdfe6"/>
+<path d="M120 72 C 150 60 196 70 206 92 C 200 104 170 108 140 102 C 120 98 112 84 120 72 Z" fill="#ffffff" stroke="#b9c0c8"/>
+<path d="M200 90 L232 110 L206 98 Z" fill="#e6e9ec" stroke="#b9c0c8"/>
+<path d="M124 76 C 110 60 104 40 110 22" fill="none" stroke="#ffffff" stroke-width="9"/>
+<path d="M124 76 C 110 60 104 40 110 22" fill="none" stroke="#b9c0c8" stroke-width="1"/>
+<circle cx="112" cy="20" r="8" fill="#ffffff" stroke="#b9c0c8"/>
+<path d="M104 20 L72 30 L104 24 Z" fill="#9aa2aa"/>
+<circle cx="113" cy="18" r="1.8" fill="#111"/>
+<g stroke="#5a5a5a" stroke-width="3"><path d="M150 104 L146 172"/><path d="M168 104 L174 172"/></g>
+<g stroke="#ffffff" stroke-width="5" stroke-dasharray="4 5"><path d="M149 130 L147 168"/><path d="M170 130 L173 168"/></g>
+<g stroke="#5a5a5a" stroke-width="3" stroke-linecap="round"><path d="M146 172 L124 176 M146 172 L136 180 M146 172 L156 180"/><path d="M174 172 L196 176 M174 172 L184 180 M174 172 L164 180"/></g>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333">
+<rect x="236" y="186" width="44" height="5" fill="#333"/><text x="200" y="192">50 cm</text>
+</g>
+</svg>
