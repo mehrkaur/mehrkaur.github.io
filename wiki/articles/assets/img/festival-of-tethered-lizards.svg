@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#cfe2f0"/>
+<g stroke="#ffffff" stroke-width="2"><path d="M10 30 H70 M120 20 H190 M220 50 H290"/></g>
+<path d="M0 150 L200 150 L200 200 L0 200 Z" fill="#7a7468"/>
+<path d="M200 150 L210 200" stroke="#5a554c" stroke-width="3"/>
+<g fill="#9a948a"><rect x="20" y="124" width="30" height="26"/><rect x="60" y="128" width="24" height="22"/></g>
+<g stroke="#333" stroke-width="1.5"><path d="M24 150 L24 158 M46 150 L46 158 M64 150 L64 158 M80 150 L80 158"/></g>
+<g fill="#334"><circle cx="120" cy="136" r="4"/><rect x="117" y="140" width="6" height="10"/><circle cx="150" cy="136" r="4"/><rect x="147" y="140" width="6" height="10"/><circle cx="180" cy="136" r="4"/><rect x="177" y="140" width="6" height="10"/></g>
+<g stroke="#c9a24a" stroke-width="1"><path d="M122 138 L210 60"/><path d="M152 138 L250 90"/><path d="M182 138 L270 40"/></g>
+<g fill="#a8c07a" stroke="#5a6a3a"><path d="M210 60 l-12 -10 l20 -4 l6 18 z"/><path d="M250 90 l-12 -10 l20 -4 l6 18 z"/><path d="M270 40 l-12 -10 l20 -4 l6 18 z"/></g>
+</svg>
