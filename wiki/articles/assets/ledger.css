@@ -1,0 +1,102 @@
+/* The Open Ledger: shared stylesheet */
+html { font-size: 100%; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #202122;
+  font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.page { max-width: 960px; margin: 0 auto; padding: 1em 1.5em 3em; }
+
+/* header */
+.site-header {
+  display: flex; align-items: baseline; gap: 0.9em; flex-wrap: wrap;
+  border-bottom: 1px solid #a2a9b1; padding-bottom: 0.5em; margin-bottom: 1em;
+}
+.site-header .wordmark {
+  font-family: Georgia, "Linux Libertine", "Times New Roman", serif;
+  font-size: 1.6em; color: #202122; text-decoration: none;
+}
+.site-header .tagline { color: #54595d; font-size: 0.85em; font-style: italic; }
+
+/* headings */
+h1, h2, h3 {
+  font-family: Georgia, "Linux Libertine", "Times New Roman", serif;
+  font-weight: normal; color: #000000; line-height: 1.3;
+}
+h1 { font-size: 1.9em; margin: 0.2em 0 0; border-bottom: 1px solid #a2a9b1; padding-bottom: 0.1em; }
+.subtitle { color: #54595d; font-size: 0.85em; margin: 0.3em 0 1em; }
+h2 { font-size: 1.45em; margin: 1.4em 0 0.5em; border-bottom: 1px solid #a2a9b1; padding-bottom: 0.1em; }
+h3 { font-size: 1.15em; margin: 1.1em 0 0.3em; font-weight: bold; }
+
+/* links */
+a { color: #3366cc; text-decoration: none; }
+a:visited { color: #795cb2; }
+a:hover { text-decoration: underline; }
+
+/* infobox */
+.infobox {
+  float: right; clear: right; width: 290px;
+  margin: 0 0 1em 1.4em;
+  background: #f8f9fa; border: 1px solid #a2a9b1;
+  font-size: 0.85em; line-height: 1.45;
+  border-collapse: collapse;
+}
+.infobox caption { font-size: 1.2em; font-weight: bold; padding: 0.3em; }
+.infobox th, .infobox td { padding: 0.25em 0.5em; vertical-align: top; text-align: left; }
+.infobox th { width: 42%; }
+.infobox .ib-image { text-align: center; padding: 0.5em; }
+.infobox .ib-image img { max-width: 100%; height: auto; border: 1px solid #c8ccd1; }
+.infobox .ib-caption { display: block; font-size: 0.92em; padding-top: 0.25em; text-align: center; }
+.infobox .ib-section { background: #eaecf0; text-align: center; font-weight: bold; }
+
+/* quick facts */
+.quick-facts-box {
+  background: #f8f9fa; border: 1px solid #a2a9b1;
+  padding: 0.4em 1em; margin: 1em 0; display: inline-block; max-width: 560px;
+}
+.quick-facts-box h2 { font-size: 1.05em; border: 0; margin: 0.2em 0; font-weight: bold; font-family: inherit; }
+#quick-facts { margin: 0.2em 0 0.4em 1.2em; padding: 0; }
+
+/* table of contents */
+#toc {
+  display: inline-block; background: #f8f9fa; border: 1px solid #a2a9b1;
+  padding: 0.5em 1.2em 0.6em; font-size: 0.9em; margin: 0.6em 0 1em;
+}
+#toc .toc-title { font-weight: bold; text-align: center; margin: 0; }
+#toc ol { margin: 0.3em 0 0 1.2em; padding: 0; }
+
+/* body */
+p { margin: 0.5em 0 0.8em; }
+blockquote { margin: 1em 2em; padding: 0.2em 1em; border-left: 3px solid #c8ccd1; }
+blockquote .attribution { display: block; color: #54595d; font-size: 0.9em; margin-top: 0.3em; }
+sup.reference { font-size: 0.75em; line-height: 1; }
+
+/* tables */
+.wikitable {
+  border-collapse: collapse; margin: 1em 0; background: #f8f9fa;
+  border: 1px solid #a2a9b1; font-size: 0.9em;
+}
+.wikitable caption { font-weight: bold; padding: 0.3em; }
+.wikitable th, .wikitable td { border: 1px solid #a2a9b1; padding: 0.3em 0.6em; text-align: left; vertical-align: top; }
+.wikitable th { background: #eaecf0; }
+
+/* references, see also, categories, footer */
+.reflist { font-size: 0.88em; padding-left: 1.8em; }
+.reflist li { margin-bottom: 0.3em; }
+.catlinks {
+  clear: both; margin-top: 2em; padding: 0.4em 0.7em;
+  border: 1px solid #a2a9b1; background: #f8f9fa; font-size: 0.88em;
+}
+.site-footer { clear: both; margin-top: 1.5em; border-top: 1px solid #a2a9b1; padding-top: 0.7em; font-size: 0.8em; color: #54595d; }
+.site-footer p { margin: 0.2em 0; }
+
+/* narrow screens */
+@media (max-width: 720px) {
+  .page { padding: 0.8em 0.9em 2em; }
+  .infobox { float: none; width: auto; margin: 0 0 1em; }
+  .wikitable { display: block; overflow-x: auto; }
+  blockquote { margin: 1em 0.5em; }
+}
