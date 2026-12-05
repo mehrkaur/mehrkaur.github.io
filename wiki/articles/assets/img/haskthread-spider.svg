@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect width="300" height="200" fill="#f7f5ef"/>
+<path d="M150 112 Q 210 150 290 190" fill="none" stroke="#e0a82e" stroke-width="3"/>
+<g fill="none" stroke="#4a3322" stroke-width="3" stroke-linecap="round">
+<path d="M140 88 Q 110 60 80 52 L66 56"/><path d="M160 88 Q 190 60 220 52 L234 56"/>
+<path d="M136 96 Q 100 86 70 92 L56 102"/><path d="M164 96 Q 200 86 230 92 L244 102"/>
+<path d="M136 104 Q 100 116 74 136 L66 150"/><path d="M164 104 Q 200 116 226 136 L234 150"/>
+<path d="M140 110 Q 116 136 104 162 L104 176"/><path d="M160 110 Q 184 136 196 162 L196 176"/>
+</g>
+<ellipse cx="150" cy="86" rx="13" ry="12" fill="#4a3322"/>
+<ellipse cx="150" cy="114" rx="19" ry="23" fill="#d9a53a"/>
+<path d="M140 104 H160 M138 114 H162 M140 124 H160" stroke="#a87c22" stroke-width="2"/>
+<path d="M56 30 H244" stroke="#333" stroke-width="1"/><path d="M56 25 v10 M244 25 v10" stroke="#333" stroke-width="1"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333">
+<text x="150" y="22" text-anchor="middle">leg span 18 cm</text>
+<rect x="20" y="182" width="52" height="5" fill="#333"/><text x="78" y="188">5 cm</text>
+</g>
+</svg>
