@@ -1,103 +1,108 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <!--<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Candal&display=swap" rel="stylesheet">-->
-    <style>
-        p {
-            color: #2e282a;
-        }
-
-        h1 {
-            font-size: 80px;
-            margin-top: 8%;
-        }
-
-        h2 {
-            font-size: 70px;
-        }
-
-        h1,
-        h2 {
-            color: #f06543;
-            padding: 0px;
-            margin-bottom: 0px;
-        }
-
-        #title {
-            display: flex;
-            height: 400px;
-            margin-top: 10%;
-        }
-
-        a {
-            color: #f06543;
-            text-decoration: underline;
-
-        }
-
-        #headshot {
-            display: inline-block;
-            /* border-color: black; */
-            margin-right: 0%;
-            padding-right: 0%;
-        }
-
-        #welcome {
-            /* border-color: black; */
-            width: 50%;
-            padding-left: 0px;
-            margin-left: 0px;
-        }
-
-        #welcome p {
-            font-size: 15pt;
-        }
-    </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mehr Kaur</title>
+  <meta name="description" content="Mehr Kaur is an MS student in Computer Science at the University of Illinois Urbana-Champaign, working on causal interpretability in the Crowd Dynamics Lab.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="home.css">
 </head>
-
 <body>
-    <div id=container>
-        <div id="nav">
-            <ul>
-                <li><a class="active" href="index.html">Home</a></li>
-                <li><a href="swe.html">SWE</a></li>
-                <li><a href="dataviz.html">Data Viz</a></li>
-                <li><a href="connect.html">Connect</a></li>
-                <li> <a href="Mehr_Kaur.pdf" download="mehr_kaur_resume">Resume</a>
-                </li>
-            </ul>
+  <div class="wrapper">
+    <header class="sidebar">
+      <h1>Mehr Kaur</h1>
+      <img class="photo" src="headshot_zoomed.jpg" width="200" height="200" alt="Photo of Mehr Kaur">
+      <div class="intro">
+        <p>MS Student in Computer Science</p>
+        <p><a href="https://crowddynamicslab.github.io/">Crowd Dynamics Lab</a>, University of Illinois Urbana-Champaign</p>
+        <p>Urbana, Illinois</p>
+      </div>
+      <ul class="links">
+        <li>
+          <a href="https://www.linkedin.com/in/mehr-kaur/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mehrkaur" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a href="Mehr_Kaur.pdf" download="Mehr_Kaur_CV.pdf" aria-label="CV (PDF download)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8"/></svg>
+            <span>CV</span>
+          </a>
+        </li>
+      </ul>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>I'm an MS student in Computer Science at the University of Illinois Urbana-Champaign, advised by <a href="https://sundaram.cs.illinois.edu">Dr. Hari Sundaram</a> in the <a href="https://crowddynamicslab.github.io/">Crowd Dynamics Lab</a>. I'm interested in causal interpretability, and my current work centers on reasoning and memory in AI models. If we can draw causal conclusions about how models learn and store knowledge, we can use them to change how models are developed and make them safer. I'm especially interested in how alignment rules and safeguards actually work inside a model, so we can make them more robust.</p>
+        <p>Before returning to academia, I spent almost three years at HAVI, most recently as a decision scientist, where I built AI systems for demand forecasting, text analysis, and supply planning. I saw how often people treat the systems they rely on as black boxes. That worries me in high-stakes areas like law and healthcare, and it's what drew me to interpretability. I earned my B.S. in Computer Science from Columbia University in 2023.</p>
+        <p>I plan to pursue a PhD, and I'm also open to research roles in industry. If our interests overlap, I'd love to hear from you.</p>
+      </section>
+
+      <section id="research">
+        <h2>Research Experience</h2>
+        <div class="entry">
+          <h3>Crowd Dynamics Lab, University of Illinois Urbana-Champaign</h3>
+          <p class="meta">With Dr. Hari Sundaram · Aug 2026 – Present</p>
+          <p>Research on causal interpretability, currently focused on reasoning and memory in AI models.</p>
         </div>
-        <div id="title">
-            <div id="headshot" style="width: 27%;">
-                <img id="headshot" src="headshot_zoomed.jpg" alt="headshot">
-
-            </div>
-            <div id="welcome">
-                <h1>Hi! <span style="font-weight: normal;">My name is Mehr.</span></h1>
-                <p>Welcome to my page! I am recent grad from Columbia University with a B.S. in Computer Science and a
-                    minor in Political Science. My specialization is Intelligent Systems, and I am passionate about
-                    using
-                    data to contribute to a healthier, safer, happier world. When I'm not coding, you
-                    can find me drawing, making music, or tinkering. Feel free to <a
-                        href="https://mehrkaur.github.io/connect.html">reach out</a>! I'd love to hear from you.</p>
-
-            </div>
-
+        <div class="entry">
+          <h3>Computer-Enabled Abilities Lab, Columbia University</h3>
+          <p class="meta">With Dr. Brian Smith · Feb 2023 – June 2023</p>
+          <p>Led a team of 6 building an interactive website to demonstrate spatialized audio that makes video games more accessible to blind and low-vision players.</p>
         </div>
-        <!--<div id="about_me">
-        <p>about me</p>
-    </div>-->
+        <div class="entry">
+          <h3>Salleb-Aouissi Lab, Columbia University</h3>
+          <p class="meta">With Dr. Ansaf Salleb-Aouissi and Dr. Nakul Verma · May 2021 – Jan 2022</p>
+          <p>Built a solver for propositional logic proofs using A* search with weighted heuristics. It powers the hint feature in <a href="https://logiclearner.ctl.columbia.edu/">LogicLearner</a>, a practice tool used by 250+ Discrete Math students per semester (<a href="https://arxiv.org/abs/2503.19280">paper</a>).</p>
+        </div>
+        <div class="entry">
+          <h3>Internet Real-Time Lab, Columbia University</h3>
+          <p class="meta">With Dr. Henning Schulzrinne · Jan 2021 – May 2021</p>
+          <p>Analyzed network traffic from home IoT devices to help create a privacy grading deliverable for Consumer Reports.</p>
+        </div>
+        <div class="entry">
+          <h3>Dark Energy Survey, Fermilab</h3>
+          <p class="meta">With Dr. Brian Nord · Oct 2017 – Aug 2019</p>
+          <p>As a high school student, searched for signs of black holes in survey data. Proposed and implemented an LSTM approach that changed the direction of the team's project.</p>
+        </div>
+      </section>
 
+      <section id="teaching">
+        <h2>Teaching</h2>
+        <p>Teaching Assistant for:</p>
+        <div class="entry">
+          <h3>University of Illinois Urbana-Champaign</h3>
+          <ul>
+            <li>CS 222: Software Design Lab, Fall 2026</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Columbia University <span class="meta">(Sept 2020 – Sept 2022)</span></h3>
+          <ul>
+            <li>COMS W3134: Data Structures in Java</li>
+            <li>COMS W1004: Introduction to Computer Science and Programming in Java</li>
+            <li>COMS W3203: Discrete Mathematics</li>
+          </ul>
+        </div>
+      </section>
 
-    </div>
-
-
-
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:mehrk2@illinois.edu">mehrk2@illinois.edu</a></p>
+      </section>
+    </main>
+  </div>
 </body>
-
 </html>
